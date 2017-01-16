@@ -1,7 +1,7 @@
 # codeception example tests
 
 ## preconditions
-- installed Firefox v 45.0.2
+- installed Firefox v 45.0.2 (the version is important to avoid problems with current selenium version)
 - installed Java Runtime Environment
 
 ## technology
